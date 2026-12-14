@@ -1,0 +1,17 @@
+# Fichiers de compilation STM32CubeIDE
+firmware/**/Debug/
+firmware/**/Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+
+# Bibliothèques ST régénérées par CubeMX (GENERATE CODE)
+firmware/**/Drivers/
+
+# Réglages locaux de l'IDE
+firmware/**/.settings/
+*.launch
