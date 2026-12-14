@@ -96,7 +96,7 @@ static void buzzer_bip(uint32_t freq_hz, uint32_t duree_ms)
 }
 
 typedef enum { VEILLE, SONNERIE, CONTROLE } Etat;
-#define DELAI_CONTROLE_MS  (30000UL)   /* contrôle 5 min après l'arrêt */
+#define DELAI_CONTROLE_MS  (5UL * 60UL * 1000UL)   /* contrôle 5 min après l'arrêt */
 #define DUREE_CONTROLE_MS  60000UL                 /* 60 s pour repasser le badge */
 static uint32_t controle_a = 0;                    /* 0 = pas de contrôle prévu */
 static uint32_t debut_controle = 0;

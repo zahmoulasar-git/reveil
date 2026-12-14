@@ -5,7 +5,7 @@
 #include <stdio.h>
 
 /* 1 = affiche dans la console la raison d'un échec de lecture (carte vue mais mal lue) */
-#define RC522_DEBUG 1
+#define RC522_DEBUG 0
 
 /* Registres MFRC522 */
 #define CommandReg     0x01
